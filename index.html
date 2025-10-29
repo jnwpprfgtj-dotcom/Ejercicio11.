@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <title>Imagen Información</title>
+    <link rel="stylesheet" href="estilo.css">
+  </head>
+
+  <body>
+    <main id="tarjeta">
+      <div class="receta-item">
+        <img src="enchiladas.png" alt="pastel" id="img-pastel" onclick="mostrarReceta('info-pastel')">
+
+        <div id="info-pastel" class="info-receta">
+          <div class="receta-contenido">
+          <div class="contenido-dividido">
+          <div class="receta-texto">
+            <h1>Enchiladas Verdes</h1>
+            <h2>tambien conocidas como:</h2>
+          <ul>
+            <li>Enchiladas suizas</li>
+          </ul>
+          <h3>Historia de la creacion</h3>
+          <p>Las enchiladas son un plato tradicional mexicano que consiste en tortillas de maíz enrolladas o dobladas, 
+            rellenas de diversos ingredientes y bañadas en una salsa de chile. Aunque la idea básica es la misma, existen 
+            innumerables variaciones regionales en México y otros países, que se distinguen por el tipo de salsa, el relleno 
+            y la guarnición.
+          </p>
+          </div>
+          <div class="receta-imagen">
+          <img src="enchiladas.png">
+        </div>
+
+        <button class="boton-cerrar" onclick="cerrarReceta('info-pastel')">Cerrar Receta</button>
+        </div>
+      </div>
+    </main>
+    <script src="ejecucion.js"></script>
+  </body>
+</html>
